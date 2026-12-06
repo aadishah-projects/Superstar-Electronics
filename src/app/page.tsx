@@ -31,13 +31,13 @@ const storyMoments = [
     detail: "We help customers get cameras online, connected, and easy to check from the phone.",
   },
   {
-    image: "/story/dealer-partners.jpg",
+    image: "/story/relationship-handover.jpg",
     label: "The people behind the work",
     title: "Relationships matter in security",
     detail: "Good products and dependable local relationships make support easier when it matters.",
   },
   {
-    image: "/story/network-visit.jpg",
+    image: "/story/knowledge-sharing.jpg",
     label: "Always learning",
     title: "From Chitwan to the wider network",
     detail: "We keep learning from partners, sites, and the people who use these systems every day.",
@@ -83,7 +83,31 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <section className="px-4 py-7 sm:px-6 lg:px-8"><Container className="grid gap-6 lg:grid-cols-[0.84fr_1.16fr] lg:items-center"><div><p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">More than a product counter</p><h2 className="mt-2 max-w-xl font-heading text-2xl font-semibold tracking-tight text-[#1d3e68] sm:text-3xl">We turn a security concern into a system you can trust.</h2><p className="mt-3 max-w-xl text-sm leading-6 text-[#75849a]">Super Star Electronics is a Chitwan-based team. We listen first, match the right products to the space, install carefully, and stay available when the system needs attention.</p><div className="mt-5 grid gap-2 sm:grid-cols-2"><div className="flex gap-3 rounded-xl border border-[#dce6f2] bg-white p-3"><IconMark name="support" className="h-8 w-8 shrink-0" /><div><p className="text-sm font-semibold text-[#31516f]">Straight answers</p><p className="mt-1 text-xs leading-5 text-[#8190a1]">No confusing packages or unnecessary equipment.</p></div></div><div className="flex gap-3 rounded-xl border border-[#dce6f2] bg-white p-3"><IconMark name="tools" className="h-8 w-8 shrink-0" /><div><p className="text-sm font-semibold text-[#31516f]">Careful handover</p><p className="mt-1 text-xs leading-5 text-[#8190a1]">A clean setup and practical help using it.</p></div></div></div></div><div className="grid grid-cols-[1.15fr_0.85fr] gap-3"><div className="relative min-h-[260px] overflow-hidden rounded-2xl"><Image src="/story/field-team.jpg" alt="Security professionals meeting outside a customer location" fill sizes="(min-width: 1024px) 35vw, 100vw" className="object-cover" /></div><div className="grid gap-3"><div className="relative min-h-[124px] overflow-hidden rounded-2xl"><Image src="/story/dealer-partners.jpg" alt="Super Star Electronics team with dealer partner agreements" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" /></div><div className="relative min-h-[124px] overflow-hidden rounded-2xl"><Image src="/story/team-learning.jpg" alt="Security industry partners and teams learning together" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" /></div></div></div></Container></section>
+      <section id="ezviz-training-event" className="px-4 pb-7 sm:px-6 lg:px-8">
+        <Container>
+          <div className="grid overflow-hidden rounded-2xl border border-[#dce6f2] bg-white shadow-[0_12px_35px_rgba(25,65,115,0.07)] lg:grid-cols-[1.1fr_0.9fr]">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
+              <p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">Upcoming · EZVIZ Training Program</p>
+              <h2 className="mt-3 font-heading text-2xl font-semibold tracking-tight text-[#123b75] sm:text-3xl">Learn more about EZVIZ products.</h2>
+              <p className="mt-3 max-w-xl text-sm leading-6 text-[#718198]">Join Super Star Electronics and TWD for an exclusive training program covering EZVIZ products, features, and solutions.</p>
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-xl border border-[#dce6f2] bg-[#f2f7fd] p-4"><p className="text-[0.6rem] font-bold uppercase tracking-[0.14em] text-[#1463d7]">Date</p><p className="mt-1 text-sm font-semibold text-[#31516f]">Monday, 7 December 2026</p></div>
+                <div className="rounded-xl border border-[#dce6f2] bg-[#f2f7fd] p-4"><p className="text-[0.6rem] font-bold uppercase tracking-[0.14em] text-[#1463d7]">Time</p><p className="mt-1 text-sm font-semibold text-[#31516f]">9:30 AM onwards</p></div>
+              </div>
+              <p className="mt-4 text-xs leading-5 text-[#8190a1]">Organized by Super Star Electronics · Supported by TWD</p>
+              <div className="mt-5 flex flex-wrap gap-2.5">
+                <a href={toTelHref("+977 9855026835")} className="action-primary">Call to RSVP: +977 9855026835</a>
+                <a href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent("Hello, I would like to RSVP for the EZVIZ Training Program on 7 December.")}`} target="_blank" rel="noreferrer" className="action-secondary">RSVP on WhatsApp</a>
+              </div>
+            </div>
+            <div className="relative min-h-[360px] bg-[#f2f7fd] sm:min-h-[480px]">
+              <Image src="/events/ezviz-training-program-dec-2026.png" alt="EZVIZ Training Program invitation. Monday, 7 December, from 9:30 AM. Organized by Super Star Electronics, supported by TWD. RSVP at +977 9855026835." fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-contain p-3 sm:p-5" />
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="px-4 py-7 sm:px-6 lg:px-8"><Container className="grid gap-6 lg:grid-cols-[0.84fr_1.16fr] lg:items-center"><div><p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">More than a product counter</p><h2 className="mt-2 max-w-xl font-heading text-2xl font-semibold tracking-tight text-[#1d3e68] sm:text-3xl">We turn a security concern into a system you can trust.</h2><p className="mt-3 max-w-xl text-sm leading-6 text-[#75849a]">Super Star Electronics is a Chitwan-based team. We listen first, match the right products to the space, install carefully, and stay available when the system needs attention.</p><div className="mt-5 grid gap-2 sm:grid-cols-2"><div className="flex gap-3 rounded-xl border border-[#dce6f2] bg-white p-3"><IconMark name="support" className="h-8 w-8 shrink-0" /><div><p className="text-sm font-semibold text-[#31516f]">Straight answers</p><p className="mt-1 text-xs leading-5 text-[#8190a1]">No confusing packages or unnecessary equipment.</p></div></div><div className="flex gap-3 rounded-xl border border-[#dce6f2] bg-white p-3"><IconMark name="tools" className="h-8 w-8 shrink-0" /><div><p className="text-sm font-semibold text-[#31516f]">Careful handover</p><p className="mt-1 text-xs leading-5 text-[#8190a1]">A clean setup and practical help using it.</p></div></div></div></div><div className="grid grid-cols-[1.15fr_0.85fr] gap-3"><div className="relative min-h-[260px] overflow-hidden rounded-2xl"><Image src="/story/installed-system.jpg" alt="A security system being planned at a customer location" fill sizes="(min-width: 1024px) 35vw, 100vw" className="object-cover" /></div><div className="grid gap-3"><div className="relative min-h-[124px] overflow-hidden rounded-2xl"><Image src="/story/relationship-handover.jpg" alt="Security partners sharing a moment" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" /></div><div className="relative min-h-[124px] overflow-hidden rounded-2xl"><Image src="/story/knowledge-sharing.jpg" alt="Security professionals sharing product knowledge" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" /></div></div></div></Container></section>
 
       <section className="px-4 py-7 sm:px-6 lg:px-8"><Container><div className="flex flex-wrap items-end justify-between gap-4"><div><p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">Field notes</p><h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-[#1d3e68] sm:text-3xl">A little of the work behind the work.</h2></div><div className="flex flex-wrap gap-3"><a href="https://share.google/SPTS7p2FtDBNFKmsg" target="_blank" rel="noreferrer" className="text-[0.7rem] font-semibold text-[#1463d7]">View the shared story ↗</a><a href="https://www.tiktok.com/@cctvnetworkingchitwan" target="_blank" rel="noreferrer" className="text-[0.7rem] font-semibold text-[#1463d7]">See more from the team ↗</a></div></div><div className="mt-5 grid gap-3 md:grid-cols-3">{storyMoments.map((moment) => <article key={moment.title} className="group overflow-hidden rounded-2xl border border-[#dce6f2] bg-white"><div className="relative aspect-[1.2] overflow-hidden bg-[#eaf1f7]"><Image src={moment.image} alt={moment.title} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" /></div><div className="p-4"><p className="text-[0.62rem] font-bold uppercase tracking-[0.15em] text-[#1463d7]">{moment.label}</p><h3 className="mt-2 font-heading text-lg font-semibold leading-6 text-[#234a78]">{moment.title}</h3><p className="mt-2 text-xs leading-5 text-[#8190a1]">{moment.detail}</p></div></article>)}</div></Container></section>
 

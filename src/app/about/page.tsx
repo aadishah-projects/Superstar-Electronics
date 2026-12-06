@@ -31,13 +31,13 @@ const relationshipStories = [
     detail: "The work is built on people who keep showing up for one another — before, during, and after the sale.",
   },
   {
-    image: "/story/team-portrait.jpg",
+    image: "/story/knowledge-sharing.jpg",
     label: "Shared learning",
     title: "Better systems start with better conversations",
     detail: "We stay close to product partners and the local network so our advice stays practical.",
   },
   {
-    image: "/story/dealer-summit.jpg",
+    image: "/story/installed-system.jpg",
     label: "Growing together",
     title: "A local team with a wider view",
     detail: "Our Chitwan base is part of a wider security and networking community across Nepal.",

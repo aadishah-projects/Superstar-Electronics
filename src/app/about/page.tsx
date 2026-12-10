@@ -31,7 +31,7 @@ const relationshipStories = [
     detail: "The work is built on people who keep showing up for one another — before, during, and after the sale.",
   },
   {
-    image: "/story/knowledge-sharing.jpg",
+    image: "/story/owner-at-podium.jpg",
     label: "Shared learning",
     title: "Better systems start with better conversations",
     detail: "We stay close to product partners and the local network so our advice stays practical.",

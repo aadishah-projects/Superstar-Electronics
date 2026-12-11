@@ -87,21 +87,17 @@ export default async function HomePage() {
         <Container>
           <div className="grid overflow-hidden rounded-2xl border border-[#dce6f2] bg-white shadow-[0_12px_35px_rgba(25,65,115,0.07)] lg:grid-cols-[1.1fr_0.9fr]">
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
-              <p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">Upcoming · EZVIZ Training Program</p>
-              <h2 className="mt-3 font-heading text-2xl font-semibold tracking-tight text-[#123b75] sm:text-3xl">Learn more about EZVIZ products.</h2>
-              <p className="mt-3 max-w-xl text-sm leading-6 text-[#718198]">Join Super Star Electronics and TWD for an exclusive training program covering EZVIZ products, features, and solutions.</p>
-              <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                <div className="rounded-xl border border-[#dce6f2] bg-[#f2f7fd] p-4"><p className="text-[0.6rem] font-bold uppercase tracking-[0.14em] text-[#1463d7]">Date</p><p className="mt-1 text-sm font-semibold text-[#31516f]">Monday, 7 December 2026</p></div>
-                <div className="rounded-xl border border-[#dce6f2] bg-[#f2f7fd] p-4"><p className="text-[0.6rem] font-bold uppercase tracking-[0.14em] text-[#1463d7]">Time</p><p className="mt-1 text-sm font-semibold text-[#31516f]">9:30 AM onwards</p></div>
-              </div>
+              <p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-[#1463d7]">Event recap · EZVIZ Training Program</p>
+              <h2 className="mt-3 font-heading text-2xl font-semibold tracking-tight text-[#123b75] sm:text-3xl">A day of learning and connection.</h2>
+              <p className="mt-3 max-w-xl text-sm leading-6 text-[#718198]">Super Star Electronics, with support from TWD, brought partners together to explore EZVIZ products, features, and practical solutions.</p>
               <p className="mt-4 text-xs leading-5 text-[#8190a1]">Organized by Super Star Electronics · Supported by TWD</p>
               <div className="mt-5 flex flex-wrap gap-2.5">
-                <a href={toTelHref("+977 9855026835")} className="action-primary">Call to RSVP: +977 9855026835</a>
-                <a href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent("Hello, I would like to RSVP for the EZVIZ Training Program on 7 December.")}`} target="_blank" rel="noreferrer" className="action-secondary">RSVP on WhatsApp</a>
+                <Link href="/blog" className="action-primary">Read the event recap</Link>
+                <Link href="/contact" className="action-secondary">Ask about EZVIZ</Link>
               </div>
             </div>
             <div className="relative min-h-[360px] bg-[#f2f7fd] sm:min-h-[480px]">
-              <Image src="/events/ezviz-training-program-dec-2026.png" alt="EZVIZ Training Program invitation. Monday, 7 December, from 9:30 AM. Organized by Super Star Electronics, supported by TWD. RSVP at +977 9855026835." fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-contain p-3 sm:p-5" />
+              <Image src="/blog/ezviz-training/training-audience.jpeg" alt="Attendees taking part in the EZVIZ training program" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover p-3 sm:p-5" />
             </div>
           </div>
         </Container>
